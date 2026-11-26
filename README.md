@@ -24,4 +24,4 @@ The documentation with circuit diagram, flowchart, PCB plan and enclosure plan i
 Replace the WiFi and OTA placeholders before testing, and put the placeholders back before pushing to GitHub.
 
 ## Author
-Your Name - Skill Nexis Internship
+Paluru Santhosh - Skill Nexis Internship
