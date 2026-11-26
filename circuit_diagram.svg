@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Arial, sans-serif">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="24" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Smart Agriculture System - Circuit Block Diagram</text>
+<rect x="330" y="50" width="240" height="430" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="450" y="80" text-anchor="middle" font-size="16" font-weight="bold" fill="#0c4a6e">ESP32 DevKit</text>
+<text x="450" y="100" text-anchor="middle" font-size="12" fill="#0c4a6e">FreeRTOS, WiFi, MQTT, OTA, deep sleep</text>
+<rect x="30" y="102" width="200" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="130" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Soil moisture sensor</text>
+<text x="130" y="146" text-anchor="middle" font-size="11" fill="#333">capacitive, 3.3V</text>
+<line x1="230" y1="130" x2="330" y2="130" stroke="#334155" stroke-width="2"/>
+<text x="280" y="124" text-anchor="middle" font-size="11" fill="#334155">AOUT - GPIO34</text>
+<rect x="30" y="182" width="200" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="130" y="208" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">LM35 temperature</text>
+<text x="130" y="226" text-anchor="middle" font-size="11" fill="#333">supply 5V</text>
+<line x1="230" y1="210" x2="330" y2="210" stroke="#334155" stroke-width="2"/>
+<text x="280" y="204" text-anchor="middle" font-size="11" fill="#334155">OUT - GPIO35</text>
+<rect x="30" y="262" width="200" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="130" y="288" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">LDR + 10k divider</text>
+<text x="130" y="306" text-anchor="middle" font-size="11" fill="#333">3.3V and GND</text>
+<line x1="230" y1="290" x2="330" y2="290" stroke="#334155" stroke-width="2"/>
+<text x="280" y="284" text-anchor="middle" font-size="11" fill="#334155">node - GPIO32</text>
+<rect x="30" y="342" width="200" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="130" y="368" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Push button</text>
+<text x="130" y="386" text-anchor="middle" font-size="11" fill="#333">wake-up, other leg GND</text>
+<line x1="230" y1="370" x2="330" y2="370" stroke="#334155" stroke-width="2"/>
+<text x="280" y="364" text-anchor="middle" font-size="11" fill="#334155">GPIO33 (pull-up)</text>
+<rect x="30" y="422" width="200" height="70" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="130" y="448" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">OLED SSD1306</text>
+<text x="130" y="466" text-anchor="middle" font-size="11" fill="#333">I2C 0x3C, 3.3V</text>
+<line x1="230" y1="440" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="280" y="434" text-anchor="middle" font-size="11" fill="#334155">SDA - GPIO21</text>
+<line x1="230" y1="470" x2="330" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="280" y="464" text-anchor="middle" font-size="11" fill="#334155">SCL - GPIO22</text>
+<rect x="670" y="102" width="200" height="56" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="770" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Relay module</text>
+<text x="770" y="146" text-anchor="middle" font-size="11" fill="#333">5V, active LOW</text>
+<line x1="570" y1="130" x2="670" y2="130" stroke="#9a3412" stroke-width="2"/>
+<text x="620" y="124" text-anchor="middle" font-size="11" fill="#9a3412">GPIO26 - IN</text>
+<line x1="770" y1="158" x2="770" y2="212" stroke="#9a3412" stroke-width="2"/>
+<text x="778" y="190" font-size="11" fill="#9a3412">COM / NO</text>
+<rect x="670" y="212" width="200" height="56" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="770" y="238" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Water pump</text>
+<text x="770" y="256" text-anchor="middle" font-size="11" fill="#333">+ 12V supply, diode across pump</text>
+<rect x="670" y="322" width="200" height="56" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="770" y="348" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">5V supply</text>
+<text x="770" y="366" text-anchor="middle" font-size="11" fill="#333">USB or regulator</text>
+<line x1="570" y1="350" x2="670" y2="350" stroke="#9a3412" stroke-width="2"/>
+<text x="620" y="344" text-anchor="middle" font-size="11" fill="#9a3412">5V - VIN</text>
+<text x="770" y="420" text-anchor="middle" font-size="11" fill="#333">Relay module VCC from 5V</text>
+<text x="450" y="525" text-anchor="middle" font-size="12" fill="#333">All grounds are common (ESP32, sensors, OLED, relay module, supplies).</text>
+<text x="450" y="545" text-anchor="middle" font-size="12" fill="#333">Pump supply is separate from the ESP32 supply; only grounds are joined.</text>
+</svg>
